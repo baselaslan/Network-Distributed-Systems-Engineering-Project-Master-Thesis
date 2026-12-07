@@ -3,10 +3,16 @@
 **Emulation of a Spot Market for Interdomain Connectivity Using Kathará.**
 
 
+Emulated a distributed network topology comprising multiple Autonomous Systems (ASes), representing ISPs and transit providers, interconnected through Internet Exchange Points (IXPs) and cloud environments, using [Kathará](https://github.com/KatharaFramework/Kathara), a container-based network emulation platform.
 
-Emulated a distributed network of Autonomous Systems and cloud-based environments representing a spot market involving ISPs, transit providers, and IXPs, using [Kathará](https://github.com/KatharaFramework/Kathara), a container-based network emulation platform built on Docker and extensible to Kubernetes for larger-scale deployments. Implemented OSPF for intra-domain routing and BGP for interdomain routing.
+Designed and configured OSPF for intra-domain routing and BGP for inter-domain routing to enable communication across multiple autonomous networks.
 
-Investigated the technical feasibility of routing money in the Internet ecosystem through a spot market, where transit providers sell excess capacity on a best-effort basis. Applied Economic Software-Defined Exchanges (ESDXs) as trusted intermediaries to tie the forwarding service to economic incentives. Analyzed technical and economic requirements, evaluated distributed network performance, and identified risks such as cascading failures and market imbalances, including the risk of unfair competition between transit providers.
+Investigated and emulated the proposed Economic Software-Defined Exchange (ESDX) architecture, exploring its role as a trusted intermediary connecting network packet forwarding services with monetary payment flows.
+
+Explored the technical feasibility of a spot market for interdomain connectivity, allowing transit providers to offer excess network capacity on a best-effort basis.
+
+Analyzed technical and economic requirements, evaluated network behaviour, and investigated potential failure scenarios, including cascading route failures, market imbalances, and unfair competition among transit providers.
+
 
 **Advertisement Propagation Topology**
 
